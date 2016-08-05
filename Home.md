@@ -18,5 +18,5 @@ Welcome to the vote_widget wiki!
 * Branch 전략
     * master : release ready
     * develop : Master 보내기 전 integration
-    * feature-* : 이슈, 기능별 브랜치
+    * feature/* : 이슈, 기능별 브랜치
 
